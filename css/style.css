@@ -2,14 +2,14 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --primary:    #1a3a6e;
-  --primary-lt: #2d6da5;
-  --accent:     #f0a500;
-  --bg:         #f8f9fb;
+  --primary:    #7c5c00;
+  --primary-lt: #b88a00;
+  --accent:     #1a3a6e;
+  --bg:         #fdf8ee;
   --white:      #ffffff;
-  --text:       #1e2532;
-  --text-muted: #6b7280;
-  --border:     #e5e7eb;
+  --text:       #2a2000;
+  --text-muted: #7a6a40;
+  --border:     #e8d9b0;
   --radius:     12px;
   --shadow:     0 4px 24px rgba(0,0,0,.08);
   --transition: 0.25s ease;
@@ -230,9 +230,9 @@ img { max-width: 100%; display: block; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse at 20% 50%, rgba(45,109,165,.6) 0%, transparent 60%),
-    radial-gradient(ellipse at 80% 20%, rgba(240,165,0,.3) 0%, transparent 50%),
-    linear-gradient(135deg, #0d1f3c 0%, #1a3a6e 50%, #0d2b4e 100%);
+    radial-gradient(ellipse at 20% 50%, rgba(184,138,0,.6) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(26,58,110,.3) 0%, transparent 50%),
+    linear-gradient(135deg, #3d2e00 0%, #7c5c00 50%, #5a3e00 100%);
 }
 .hero-overlay {
   position: absolute;
@@ -716,7 +716,7 @@ img { max-width: 100%; display: block; }
 .map-inner span { font-size: 0.88rem; color: var(--text-muted); }
 
 /* ===== 푸터 ===== */
-.footer { background: #0d1f3c; }
+.footer { background: #3d2e00; }
 .footer-top { padding: 60px 0 40px; border-bottom: 1px solid rgba(255,255,255,.08); }
 .footer-top-inner {
   display: grid;
